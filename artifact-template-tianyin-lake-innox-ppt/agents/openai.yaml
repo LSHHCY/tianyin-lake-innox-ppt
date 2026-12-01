@@ -1,0 +1,7 @@
+interface:
+  display_name: "天印湖学院项目汇报助手"
+  short_description: "分步收集项目背景、进展和图片，整理成学院模板的可编辑汇报 PPT"
+  icon_large: "./assets/preview.png"
+  default_prompt: "使用 $artifact-template-tianyin-lake-innox-ppt 帮我制作学院项目汇报，请先读取已有材料，再按顺序引导我补充。"
+policy:
+  allow_implicit_invocation: true
